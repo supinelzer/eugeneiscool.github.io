@@ -95,6 +95,7 @@
 
         <section id="th" class="tc act">
             <div class="vm">
+                <button class="bt kr-top" onclick="tg('km')">🧐 Критика легенд</button>
                 <button class="bt pb-top" onclick="tg('gm')">🎨 Псевдоним художника</button>
 
                 <h1>ArtHub</h1>
@@ -215,6 +216,26 @@
         <footer class="ft">
             © 2026 ArtHub. Все права защищены | by supinelzer international
         </footer>
+    </div>
+
+    <div id="km" class="md hid">
+        <div class="mw">
+            <div class="mt">
+                <h3>🧐 СУРОВАЯ КРИТИКА МИРОВЫХ ЛЕГЕНД</h3>
+                <button class="bt bs" onclick="tg('km')">X</button>
+            </div>
+            <div class="kr-box">
+                <button class="bt kr-arr" onclick="krSt(-1)">←</button>
+                <div class="kr-card">
+                    <div id="kr-num" class="kr-cnt">1 / 6</div>
+                    <img id="kr-img" src="k1.png" alt="Картина" onerror="this.style.display='none'; document.getElementById('kr-ph').style.display='flex';">
+                    <div id="kr-ph" class="kr-ph">[ Загрузи фото k1.png в корень ]</div>
+                    <h4 id="kr-tit"></h4>
+                    <p id="kr-txt"></p>
+                </div>
+                <button class="bt kr-arr" onclick="krSt(1)">→</button>
+            </div>
+        </div>
     </div>
 
     <div id="gm" class="md hid">
